@@ -23,6 +23,8 @@ I build and run CI/CD pipelines, automate deployments and keep application envir
 |---|---|
 | [**Devops**](https://github.com/CH-Wassef/Devops) | Full Jenkins pipeline: Maven build and tests, SonarQube, Nexus, Docker images pushed to Docker Hub, Docker Compose deployment, Prometheus and Grafana monitoring |
 | [**MicroServices**](https://github.com/CH-Wassef/MicroServices) | Spring Cloud architecture: Config Server, Eureka, API Gateway secured with Keycloak (OAuth2/JWT), Resilience4j circuit breakers, OpenFeign, PostgreSQL, Kafka |
+| [**CVerify Mobile**](https://cverifymma.vercel.app) | Team PWA for recruitment (Next.js, MongoDB). I built the interview preparation module and the operations jobs in GitLab CI |
+| [**SmartBuy**](https://github.com/baldimaryem/SmartBuy) | Team Flutter app for budgets and price comparison, with a Spring Boot API and Oracle |
 | [**GreenShop**](https://github.com/CH-Wassef/GreenShop) | JavaFX desktop application for an eco-friendly store, built as a team with Scrum |
 
 ### Currently
